@@ -66,7 +66,7 @@ OPENAI_API_KEY=your_openai_api_key_here
 ### 4. Run the Bot
 
 ```bash
-python bot.py
+source .venv/bin/activate && python bot.py
 ```
 
 You should see:
